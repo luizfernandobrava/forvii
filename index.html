@@ -1,0 +1,282 @@
+ <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Vitoria</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        /* --- ESTILOS GERAIS (Para ficar bonito) --- */
+        :root {
+            --cor-fundo: #0f0f1a; /* Um azul noturno bem escuro */
+            --cor-texto: #e0e0e0;
+            --cor-destaque: #d4af37; /* Um dourado elegante */
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        section {
+            min-height: 90vh; /* Cada seção ocupa quase a tela toda */
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* --- SEÇÃO 1: A CAPA --- */
+        #hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('foto1.jpg'); /* Substitua foto1.jpg pela sua melhor foto de fundo */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efeito parallax bonito */
+            height: 100vh;
+        }
+
+        #hero h1 {
+            font-size: 4rem;
+            color: var(--cor-destaque);
+            margin-bottom: 10px;
+        }
+
+        #hero p {
+            font-size: 1.5rem;
+            font-weight: 300;
+        }
+
+        /* --- SEÇÃO 2: TEXTOS --- */
+        .content-block {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05); /* Fundo semi-transparente */
+            border-radius: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .content-block h2 {
+            color: var(--cor-destaque);
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .content-block p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .highlight {
+            color: var(--cor-destaque);
+            font-weight: bold;
+        }
+
+        /* --- SEÇÃO 3: GALERIA DE FOTOS --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            width: 90%;
+            max-width: 1000px;
+            margin-top: 40px;
+        }
+
+        .photo-container {
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-container:hover {
+            transform: scale(1.03); /* Efeito de zoom leve ao passar o mouse */
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* --- SEÇÃO 4: MÚSICA (SPOTIFY) --- */
+        .spotify-container {
+            margin: 20px 0;
+            width: 100%;
+            max-width: 600px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        /* --- RODAPÉ --- */
+        footer {
+            padding: 50px;
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Responsividade para celulares */
+        @media (max-width: 768px) {
+            #hero h1 { font-size: 3rem; }
+            .content-block h2 { font-size: 2rem; }
+            .content-block { padding: 20px; width: 85%; }
+        }
+    </style>
+</head>
+<body>
+
+    <section id="hero">
+        <div data-aos="fade-up" data-aos-duration="1500">
+            <h1>Vitoria</h1>
+            <p>Eu precisava fazer algo diferente para você...</p>
+        </div>
+        <div style="position: absolute; bottom: 30px; animation: bounce 2s infinite;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-down"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+    </section>
+
+
+    <section id="declaracao">
+        <div class="content-block" data-aos="fade-right">
+            <h2>Por que eu fiz isso?</h2>
+            <p>
+                Eu queria encontrar uma forma de mostrar, mesmo que só um pouco, o quanto você tem sido especial para mim ultimamente. Palavras normais às vezes parecem não ser o suficiente.
+            </p>
+            <p>
+                Desde que a gente começou a se aproximar, meus dias ficaram diferentes. <span class="highlight">Vitoria</span>, você tem um jeito único de ver o mundo que me encanta, e cada conversa nossa é a melhor parte do meu dia.
+            </p>
+        </div>
+
+        <div class="content-block" data-aos="fade-left">
+            <h2>O que eu vejo em você</h2>
+            <p>
+                Eu adoro o jeito que você me trata, e diferente de tudo. Adoro o seu sorriso quando te deixo com raiva ou sem jeito?kk.
+            </p>
+            <p>
+                Você é uma pessoa incrível, inteligente e verdadeira. Estar perto de você me faz querer ser alguém melhor. É difícil não sorrir quando penso em você.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="fotos">
+        <h2 data-aos="zoom-in">Alguns momentos nossos</h2>
+        <p data-aos="fade-up">Pequenos registros de grandes momentos.</p>
+
+        <div class="gallery-grid">
+            <div class="photo-container" data-aos="flip-left" data-aos-delay="100">
+                <img src="foto1.jpg" alt="Nós dois">
+            </div>
+            <div class="photo-container" data-aos="flip-left" data-aos-delay="300">
+                <img src="foto2.jpg" alt="Momento legal">
+            </div>
+             <div class="photo-container" data-aos="flip-left" data-aos-delay="500">
+                <img src="foto3.jpg" alt="Outro momento">
+            </div>
+             <div class="photo-container" data-aos="flip-left" data-aos-delay="700">
+                <img src="foto4.jpg" alt="Mais uma">
+            </div>
+        </div>
+    </section>
+
+
+    <section id="musica">
+        <h2 data-aos="fade-down">A nossa trilha sonora</h2>
+        <p data-aos="fade-up">Músicas que, de alguma forma, me lembram você.</p>
+
+        <div class="spotify-container" data-aos="zoom-in-up">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2FEWcWHnDmGD6WSqpW4VYu?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <p><b>So, if she's somewhere near me, I hope to God she hears me
+There's no one else could ever make me feel I'm so alive
+I hoped she'd never leave me, please, God, you must believe me
+I've searched the universe and found myself within her eyes</b></p>
+        </div>
+
+        <div class="spotify-container" data-aos="zoom-in-up" data-aos-delay="200">
+           <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7w6PJe5KBPyvuRYxFkPssC?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+           <p><b>Maybe a kiss before I leave you this way
+            Your lips are so cold, I don't know what else to say</b>
+           </p>
+        </div>
+        <div class="spotify-container" data-aos="zoom-in-up" data-aos-delay="200">
+           <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/24UHZm1bx25ITCNUfvadlN?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+           <p><b>A vida passa tão sem graça
+Mas quando você tá perto, fica tudo bem
+Eu corro a 200 por hora
+Mas se é pra te ver mais cedo, eu posso ir bem mais além</b>
+           </p>
+        </div>
+        <div class="spotify-container" data-aos="zoom-in-up" data-aos-delay="200">
+           <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2JnCQ1KhAl976PsnuVyuvk?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+           <p><b>Você não gosta de mim
+Mas a sua mãe gosta
+Eu tenho uma proposta
+Finge que me adora
+Eu finjo que acredito
+Com o sogro eu me resolvo outra hora</b>
+           </p>
+        </div>
+        <div class="spotify-container" data-aos="zoom-in-up" data-aos-delay="200">
+           <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1WCn5QBp0Kl9uHrR0J02GS?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+           <p><b>Amanheceu
+E no meu sonho, o teu sorriso me chamando
+E eu vou voando, eu vou voando</b>
+           </p>
+        </div>
+    </section>
+
+
+    <section id="final" style="min-height: 50vh;">
+        <div data-aos="fade-up" data-aos-duration="2000">
+            <h2>Vitoria,</h2>
+            <p style="font-size: 1.3rem; max-width: 600px;">
+                Eu só queria que você soubesse disso tudo de um jeito especial.
+            </p>
+            <a href="https://wa.me/62999533834" style="text-decoration: none;">
+                <div style="margin-top: 30px; padding: 15px 30px; background-color: var(--cor-destaque); color: #000; font-weight: bold; border-radius: 30px; display: inline-block; transition: 0.3s; cursor: pointer;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                    Me manda um "oi" se gostou? so clicar aqui
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        Feito com ❤️ (e um pouco de nervosismo) para você, vivi.
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+          once: true, // A animação só acontece uma vez ao rolar
+      });
+    </script>
+    <style>
+    @keyframes bounce {
+        0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+        40% {transform: translateY(-10px);}
+        60% {transform: translateY(-5px);}
+    }
+    </style>
+</body>
+</html>
